@@ -1,0 +1,6 @@
+# Password Generator -- password-generator.py
+# Runtime
+FreeSimpleGUI>=5.1       # GUI (LGPL fork of PySimpleGUI 4; no license key, no network calls)
+pyperclip>=1.8           # copy to clipboard
+nltk>=3.8                # "common word" option; downloads the 'words' corpus on first use
+# secrets/string/os ship with Python
