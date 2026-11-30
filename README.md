@@ -102,9 +102,9 @@ password-generator/
   random characters. Use a longer length when it's on.
 - Clear the field and your clipboard when you're done. The app doesn't clear the clipboard for you.
 
-## Author
-
-Developed and designed by **Ron Staples**.
+## Credits
+* **Concept, Design & Testing:** Ron Staples
+* **Built With:** Claude AI
 
 ## License
 
